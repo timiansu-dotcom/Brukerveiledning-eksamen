@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> <!-- Setter tegnsett til UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Gjør siden mobilvennlig -->
+    <title>Steg 1</title> <!-- Tittel som vises i nettleserfanen -->
+    <script src="Brukerveiledning.js"></script> <!-- Kobler til JavaScript-fil -->
+    <link rel="stylesheet" href="index.css"> <!-- Kobler til CSS-fil for styling -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> <!-- Font Awesome for ikoner -->
+</head>
+<body>
+    <br><br><br> <!-- Litt luft øverst -->
+
+    <div class="toptekst">
+        <div class="HiTek"> <h1 id="Overskrift">Brukerveiledning</h1> </div> <!-- Overskrift på siden -->
+    </div> 
+    
+    <ul>
+        <li><a href="index.html"><div class="buttontext">Forside</div></a></li> <!-- Navigasjon: Forside -->
+        <li><a href="Steg_1.html"><div class="buttontext">Steg 1</div></a></li> <!-- Navigasjon: Steg 1 -->
+        <li><a href="Steg_2.html"><div class="buttontext">Steg 2</div></a></li> <!-- Navigasjon: Steg 2 -->
+        <li><a href="Steg_3.html"><div class="buttontext">Steg 3</div></a></li> <!-- Navigasjon: Steg 3 -->
+        <li><a href="Steg_4.html"><div class="buttontext">Steg 4</div></a></li> <!-- Navigasjon: Steg 4 -->
+    </ul>
+
+    <br><br><br> <!-- Litt luft mellom navigasjon og innhold -->
+
+    <p id="innledning-tekst">
+        Hvordan sette opp AD (AD DS) <!-- Kort introduksjon til innholdet -->
+    </p>
+
+    <div class="veiledning"> <!-- Innholdsseksjon for steg-for-steg veiledning -->
+
+        <div id="forklaringer"> <!-- Seksjon for alle forklaringer og bilder -->
+
+        <!-- Hvert "steg" inneholder en overskrift, bilde og kommentar -->
+        <div class="steg">
+            <h2>Steg 1: Åpne "add roles and features" og trykk neste helt frem til "Server Roles"</h2>
+            <img src="steg1-1.png" alt="">
+            <div class="kommentar">
+                Dette viser hvordan man åpner veiviseren for å legge til roller og funksjoner.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 2: Kryss av "Active Directory Domain Services" og legg til alle funksjonene. 
+                <br> Når du har gjort det, trykk "next" frem til "Confirmation"</h2>
+            <img src="steg1-2.png" alt="">
+            <div class="kommentar">
+                Her velger du AD DS-rollen og legger til nødvendige tilleggsfunksjoner.
+            </div>
+        </div>
+
+        <!-- Fortsetter med samme struktur for steg 3 til 14 -->
+        <div class="steg">
+            <h2>Steg 3: Huk av "Restart the destination server automaticly if required" og trykk "ja/yes" på meldingen som dukker opp. Deretter trykk install og vent til den er ferdig. Når den er ferdig, har du innstallert AD</h2>
+            <img src="steg1-5.png" alt="">
+            <div class="kommentar">
+                Dette sikrer at serveren automatisk starter på nytt om det trengs for installasjonen.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 4: Når innstallasjonen din er ferdig, Trykk "close" Da burde du ha AD DS på serveren din</h2>
+            <img src="steg1-6.jpg" alt="">
+            <div class="kommentar">
+                Lukk veiviseren når installasjonen er fullført.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 5: Slik skal det se ut i Dashboard.</h2>
+            <img src="steg1-7.png" alt="">
+            <div class="kommentar">
+                Likt som DHCP rollen. Nå har du lett tilgang til AD rollen.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 6: Trykk på flagget med en varsel trekant. Deretter leter du etter "Configuration required for Active Directory Domain" og trykker på "Promote this server to a domain controller"</h2>
+            <img src="steg1-9.jpg" alt="">
+            <div class="kommentar">
+                Her starter du konfigurasjonen for å gjøre serveren om til en domenekontroller.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 7: Du skal komme inn på denne siden. Trykk på "Add a new forest" og skriv det du vil at domenet ditt skal hete. F.eks: ad.domain. Det må bestå av 2 ord som bli skilt av et punktum</h2>
+            <img src="steg1-10.png" alt="">
+            <div class="kommentar">
+                Her oppretter du et nytt domene og bestemmer domenenavnet.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 8: Her skal vi velge hvor gamle program serveren vår skal kunne kjøre. Jeg velger 2025, men du velger det du tenker passer best. Vi må også ha et restore-passord. Det kan være lurt å skrive det samme passordet som du skrev på administrator. Trykk next.</h2>
+            <img src="steg1-11.jpg" alt="">
+            <div class="kommentar">
+                Velg funksjonsnivå og sett et gjenopprettingspassord for domenet.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 9: Trykk next helt frem til "Additional Options" og sjekk at NetBIOS viser starten av domene-navnet ditt. I mitt tilfelle "AD". Trykk next. </h2>
+            <img src="steg1-13.png" alt="">
+            <div class="kommentar">
+                NetBIOS-navnet genereres automatisk basert på domenet, men bør dobbeltsjekkes.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 10: Her skal vi velge hvor informasjonen din i AD bli lagret. Vi beholder standard-valget og går videre. Trykk next.</h2>
+            <img src="steg1-14.jpg" alt="">
+            <div class="kommentar">
+                Standard-lagringsplasseringer fungerer fint i de fleste tilfeller.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 11: Her får vi en kort oppsummering av oppsettet vårt. Den viser oss hvordan vi kunne gjort dette ved å skrevet dette i Powershell. Trykk next.</h2>
+            <img src="steg1-15.jpg" alt="">
+            <div class="kommentar">
+                Dette er en oversikt før domenet opprettes.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 12: Her får vi en varsel om at den ikke finner DNS. Den skal vi nå innstallere med AD. Trykk innstall</h2>
+            <img src="steg1-16.png" alt="">
+            <div class="kommentar">
+                AD krever DNS, og installasjonen legger det automatisk til.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 13: Når denne meldingen kommer opp, trykk next.</h2>
+            <img src="steg1-17.png" alt="">
+            <div class="kommentar">
+                Bekreft valgene dine før installasjonen starter.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 14: Du har nå AD og DNS på serveren din. Hvis alt funker som det skal, vile det være slik:</h2>
+            <img src="steg1-18.png" alt="">
+            <div class="kommentar">
+                Fullført! Domenekontroller og DNS er nå konfigurert.
+            </div>
+        </div>
+    
+    </div>
+    <br><br><br> <!-- Litt plass nederst -->
+    
+</body>
+</html>

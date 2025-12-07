@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steg 4</title>
+    <script src="Brukerveiledning.js"></script>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <br><br><br>
+
+    <div class="toptekst">
+        <div class="HiTek"> <h1 id="Overskrift">Brukerveiledning</h1> </div>
+    </div> 
+    
+    <ul>
+        <li><a href="index.html"><div class="buttontext">Forside</div></a></li>
+        <li><a href="Steg_1.html"><div class="buttontext">Steg 1</div></a></li>
+        <li><a href="Steg_2.html"><div class="buttontext">Steg 2</div></a></li>
+        <li><a href="Steg_3.html"><div class="buttontext">Steg 3</div></a></li>
+        <li><a href="Steg_4.html"><div class="buttontext">Steg 4</div></a></li>
+    </ul>
+
+    <br><br><br>
+
+    <p id="innledning-tekst">
+        Melde klient inn i domenet
+    </p>
+
+    <div class="veiledning">
+
+        <div id="forklaringer">
+
+            <div class="steg">
+                <h2>Steg 1: Ta et kontrollpunkt av klienten din. Logg deg in på klienten din (VM) og gå inn på "Command Promt" (Søk "cmd" i windows) og skriv inn "ipconfig". Sørg for at klienten får en IP-adresse fra serveren.</h2>
+                <img src="steg4-1.png" alt="">
+                <div class="kommentar">
+                    Dette bekrefter at klienten får riktig IP-konfigurasjon fra DHCP-serveren.
+                </div>
+            </div>
+
+            <div class="steg">
+                <h2>Steg 2: Nå skal vi gå igjennom prosessen der vi melder inn klienten vår i domenet vårt. Gå inn på "settings/innstillinger" og velg "system". Bla deg ned til du finner "Domain or workgroup" og trykk på den.</h2>
+                <img src="steg4-2.png" alt="">
+                <div class="kommentar">
+                    Her finner du menyen som lar deg endre om maskinen tilhører et domene eller en arbeidsgruppe.
+                </div>
+            </div>
+
+            <div class="steg">
+                <h2>Steg 3: Trykk på "change".</h2>
+                <img src="steg4-3.jpg" alt="">
+                <div class="kommentar">
+                    Dette åpner vinduet hvor du kan skrive inn domenenavnet.
+                </div>
+            </div>
+
+            <div class="steg">
+                <h2>Steg 4: Huk av "domain" og skriv inn navnet på domenet ditt.(x.x)</h2>
+                <img src="steg4-4.jpg" alt="">
+                <div class="kommentar">
+                    Domenenavnet må være identisk med det du satt opp på serveren.
+                </div>
+            </div>
+
+            <div class="steg">
+                <h2>Steg 5: Her må du skrive inn administrator innloggingen på serveren din for å gi videre.</h2>
+                <img src="steg4-5.jpg" alt="">
+                <div class="kommentar">
+                    Dette bekrefter til serveren at du har rettigheter til å legge maskinen inn i domenet.
+                </div>
+            </div>
+
+            <div class="steg">
+                <h2>Steg 6: Nå er klienten meldt inn i domenet. Trykk ok på begge vinduene.</h2>
+                <img src="steg4-6.png" alt="">
+                <img src="steg4-7.png" alt="">
+                <div class="kommentar">
+                    Etter godkjenning blir maskinen automatisk lagt til i domenet.
+                </div>
+            </div>
+
+            <div class="steg">
+                <h2>Steg 7: Nå skal det dukke opp ett vindu som sier at vi må restarte klienten. Trykk "restart now"</h2>
+                <img src="steg4-8.jpg" alt="">
+                <div class="kommentar">
+                    En omstart er nødvendig før domenekontoen kan brukes.
+                </div>
+            </div>
+
+            <div class="steg">
+                <h2>Steg 8: Nå må du logge inn på vår administrator domenebruker. Trykk på "other user"</h2>
+                <img src="steg4-9.png" alt="">
+                <div class="kommentar">
+                    Dette lar deg skrive inn en konto som ligger i domenet, ikke den lokale brukeren.
+                </div>
+            </div>
+
+            <div class="steg">
+                <h2>Steg 9: Du kan logge på administrator domenebrukeren ved å skrive inn "domenenavn\\administrator" og skrive inn administrator passordet ditt. Trykk enter</h2>
+                <img src="steg4-10.jpg" alt="">
+                <div class="kommentar">
+                    Dette logger deg inn med domenekontoen du opprettet på serveren.
+                </div>
+            </div>
+
+            <div class="steg">
+                <h2>Steg 10: Når du har logget deg inn er det en siste ting vi skal sjekke. Naviger tilbake til "domain and workgroup" "innstillinger -> system -> domain and workgroup" og sjekk at domenenavne ditt dukker opp under "domain"</h2>
+                <img src="steg4-11.png" alt="">
+                <div class="kommentar">
+                    Her kan du bekrefte at klienten er riktig tilkoblet domenet.
+                </div>
+            </div>
+
+            <div class="steg">
+                <h2>Gratulerer! Du har nå lagt til AD rollen i din windows server og meldt inn en klient i domenet ditt.</h2>
+                <br><br>
+                <h2>Hvis du vil lære om GPO , kan du sjekke ut denne lenken: <a id="link" href="https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-management-console?utm_source=chatgpt.com">GPO-Mircosoft</a></h2>
+            </div>
+
+        </div>
+
+    </div>
+
+    <br><br><br>
+    
+</body>
+</html>

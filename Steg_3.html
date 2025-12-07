@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steg 3</title>
+    <script src="Brukerveiledning.js"></script>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <br><br><br>
+
+    <div class="toptekst">
+        <div class="HiTek"> <h1 id="Overskrift">Brukerveiledning</h1> </div>
+    </div> 
+    
+    <ul>
+        <li><a href="index.html"><div class="buttontext">Forside</div></a></li>
+        <li><a href="Steg_1.html"><div class="buttontext">Steg 1</div></a></li>
+        <li><a href="Steg_2.html"><div class="buttontext">Steg 2</div></a></li>
+        <li><a href="Steg_3.html"><div class="buttontext">Steg 3</div></a></li>
+        <li><a href="Steg_4.html"><div class="buttontext">Steg 4</div></a></li>
+    </ul>
+
+    <br><br><br>
+
+    <p id="innledning-tekst">
+        Legge til DNS i DHCP
+    </p>
+
+    <div class="veiledning">
+
+        <div id="forklaringer">
+
+        <div class="steg">
+            <h2>Nå skal vi si til DHCP at den skal være DNS. Gå tilbake inn på DHCP-manager, deretter går du inn på "IPV4 filen og finner "Server options" Høyre på den og velg "Configure options"</h2>
+            <img src="steg3-1.png" alt="">
+            <div class="kommentar">
+                Dette valget lar deg konfigurere hvilke nettverksinnstillinger DHCP skal sende ut til klienter, inkludert DNS-server.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 2: Trykk på "Advanced" og huk av "DNS Servers(006)". Deretter leggerdu til serverens IP-adresse og trykker "ADD". Trykk "OK"</h2>
+            <img src="steg3-2.png" alt="">
+            <div class="kommentar">
+                Her legger du inn IP-adressen til DNS-serveren slik at alle klienter får riktig DNS automatisk.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 3: Nå skal vi restarte DHCP serveren slik vi gjorde på forrige veiledning.</h2>
+            <img src="steg3-3.jpg" alt="">
+            <div class="kommentar">
+                En omstart gjør at DHCP-tjenesten oppdaterer seg og begynner å bruke de nye DNS-innstillingene.
+            </div>
+        </div>
+    </div>
+
+    <br><br><br>
+    
+</body>
+</html>

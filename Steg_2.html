@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steg 2</title>
+    <script src="Brukerveiledning.js"></script>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <br><br><br>
+
+    <div class="toptekst">
+        <div class="HiTek"> <h1 id="Overskrift">Brukerveiledning</h1> </div>
+    </div> 
+    
+    <ul>
+        <li><a href="index.html"><div class="buttontext">Forside</div></a></li>
+        <li><a href="Steg_1.html"><div class="buttontext">Steg 1</div></a></li>
+        <li><a href="Steg_2.html"><div class="buttontext">Steg 2</div></a></li>
+        <li><a href="Steg_3.html"><div class="buttontext">Steg 3</div></a></li>
+        <li><a href="Steg_4.html"><div class="buttontext">Steg 4</div></a></li>
+    </ul>
+
+    <br><br><br>
+
+    <p id="innledning-tekst">
+        Autorisere DHCP server etter installasjon av AD
+    </p>
+
+    <div class="veiledning">
+
+        <div id="forklaringer">
+
+        <div class="steg">
+            <h2>Steg 1: Når vi setter opp DHCP rollen før vi setter opp AD, må vi starte opp DHCP på nytt. Trykk på DHCP-rollen på venstre siden av skjermen. Deretter høyreklikk på ditt server-navn og velg "DHCP-Manager"</h2>
+            <img src="steg2-1.png" alt="">
+            <img src="steg2-2.png" alt="">
+            <div class="kommentar">
+                Dette åpner DHCP Manager slik at du kan administrere DHCP-tjenesten.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 2: Nå ser vi at DHCP er rød. Det betyr at den ikke går/kjører. Da må vi starte dem på nytt.</h2>
+            <img src="steg2-3.png" alt="">
+            <div class="kommentar">
+                Rød status viser at DHCP-tjenesten ikke er aktiv og må startes.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 3: Høyreklikk på serveren din i listen på venstre side. Deretter trykk på "Authorize" </h2>
+            <img src="steg2-4.png" alt="">
+            <div class="kommentar">
+                Autorisering gjør at DHCP-serveren får lov til å fungere i det nye domenet.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Steg 4: Hvis du venter litt, skal det funke, men vi starter dem på nytt for sikkerhets skyld. Høyreklikk på serveren igjen og trykk på "All tasks"->"Restart"</h2>
+            <img src="steg2-5.jpg" alt="">
+            <div class="kommentar">
+                En omstart sikrer at alle innstillinger lastes inn korrekt.
+            </div>
+        </div>
+
+        <div class="steg">
+            <h2>Nå lyser dem grønt som betyr at de er oppe å går som de skal.</h2>
+            <img src="steg2-6.png" alt="">
+            <div class="kommentar">
+                 Du kan trykke på F-5 for å refreshe vinduet.
+            </div>
+        </div>
+    
+    </div>
+    <br><br><br>
+    
+</body>
+</html>

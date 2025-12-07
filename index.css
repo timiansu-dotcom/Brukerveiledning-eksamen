@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(180deg, #013f5a, #02577a, #03738c); /* Bakgrunn som matcher tema */
+    background-attachment: fixed; /* Bakgrunnen står stille når man scroller */
+    color: #ffffff;
+}
+
+/* Toppseksjon med hovedoverskrift */
+.toptekst {
+    display: flex; /* Sentrerer innholdet horisontalt */
+    justify-content: center;
+    align-items: center;
+    background-color: #012f40; /* Mørkere toppfelt */
+    padding: 25px 0;
+    border-bottom: 4px solid #00c8ff; /* Lys blå understrek */
+}
+
+/* Selve H1-overskriften */
+#Overskrift {
+    font-size: 48px;
+    margin: 0;
+    text-transform: uppercase; /* Stilrent uttrykk */
+    letter-spacing: 2px; /* Mer luft mellom bokstaver */
+}
+
+/* Navigasjonsmenyen øverst */
+ul {
+    position: fixed; /* Menyen følger toppen */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #013f5a;
+    margin: 0;
+    padding: 12px 0;
+    display: flex; /* Horisontale knapper */
+    justify-content: center;
+    list-style: none;
+    z-index: 1000; /* Over alt annet */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.35); /* Skygge under */
+}
+
+/* Avstand mellom navigasjonsknappene */
+ul li {
+    margin: 0 20px;
+}
+
+/* Selve knappene i menyen */
+.buttontext {
+    padding: 10px 18px;
+    background-color: #02577a; /* Standard knappfarge */
+    color: white;
+    font-size: 17px;
+    border-radius: 8px; /* Runde kanter */
+    font-weight: bold;
+    transition: 0.25s ease; /* Myk hover-effekt */
+}
+
+/* Hovereffekt på menyer */
+.buttontext:hover {
+    background-color: #0099cc; /* Lysere blå */
+    transform: scale(1.05); /* Liten zoom */
+}
+
+/* Intro-/innledningsboksen */
+#innledning-tekst {
+    width: 65%; /* Bredden på boksen */
+    margin: 40px auto;
+    background-color: #ffffff; /* Hvit tekstboks */
+    color: #222; /* Mørk tekstfarge */
+    padding: 40px;
+    border-radius: 16px; /* Runde hjørner */
+    font-size: 20px;
+    line-height: 1.7; /* Lettere å lese */
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25); /* Skygge */
+    transition: 0.2s ease;
+}
+
+/* Hover-effekt på innledningsteksten */
+#innledning-tekst:hover {
+    transform: scale(1.01); /* Liten animasjon */
+}
+
+/* Hver steg-boks i veiledningen */
+.steg {
+    width: 70%;
+    margin: 40px auto;
+    background-color: rgba(255, 255, 255, 0.95); /* Lys bakgrunn for hvert steg */
+    padding: 25px;
+    border-radius: 14px;
+    color: #000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+/* Steg-overskrift */
+.steg h2 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Bilder i hvert steg */
+.steg img {
+    width: 100%; /* Bildet fyller bredden */
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.steg img :hover {
+    transform: scale(1.5);
+}
+
+/* Kommentartekst under bilder */
+.kommentar {
+    background-color: #eef7ff; /* Lys blå boks */
+    border-left: 4px solid #0099cc; /* Markering */
+    padding: 10px 14px;
+    border-radius: 8px;
+    color: #003046;
+}

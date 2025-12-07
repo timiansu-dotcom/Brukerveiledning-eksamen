@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> <!-- Setter tegnsett til UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Gjør siden mobilvennlig -->
+    <title>Brukerveiledning</title> <!-- Tittel som vises i nettleserfanen -->
+    <script src="Brukerveiledning.js"></script> <!-- Kobler til JavaScript-fil -->
+    <link rel="stylesheet" href="index.css"> <!-- Kobler til CSS-fil for styling -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> <!-- Font Awesome for ikoner -->
+</head>
+<body>
+    
+    <br><br><br> <!-- Liten plass øverst -->
+
+    <div class="toptekst">
+        <div class="HiTek"> <h1 id="Overskrift">Brukerveiledning</h1> </div> <!-- Overskrift på siden -->
+    </div> 
+
+    <ul>
+        <li><a href="Brukerveiledning.html"><div class="buttontext">Forside</div></a></li> <!-- Navigasjon: Forside -->
+        <li><a href="Steg_1.html"><div class="buttontext">Steg 1</div></a></li> <!-- Navigasjon: Steg 1 -->
+        <li><a href="Steg_2.html"><div class="buttontext">Steg 2</div></a></li> <!-- Navigasjon: Steg 2 -->
+        <li><a href="Steg_3.html"><div class="buttontext">Steg 3</div></a></li> <!-- Navigasjon: Steg 3 -->
+        <li><a href="Steg_4.html"><div class="buttontext">Steg 4</div></a></li> <!-- Navigasjon: Steg 4 -->
+    </ul>
+
+    <br><br><br> <!-- Litt luft mellom navigasjon og innhold -->
+
+    <div id="innledning">
+        <p id="innledning-tekst">
+        Denne veiledningen gir en oversikt over hvordan du setter opp Active Directory (AD) 
+        på en Windows Server, og hvordan du deretter melder en Windows-klient inn i domenet. 
+        <br><br>
+        Du får en enkel gjennomgang av nødvendige forberedelser, installasjon av domenekontroller 
+        og steg-for-steg prosessen for å koble klientmaskiner til domenet.
+        <br><br>
+        Klikk på stegene over for å starte veiledningen.
+        <br><br>
+        Forberedelser før oppsett av Active Directory
+        <br><br>
+        Windows Server installert og oppdatert
+        <br><br>
+        Statisk IP-adresse satt
+        <br><br>
+        DNS klart (serveren skal bruke seg selv som DNS etter installasjon)
+        <br><br>
+        DHCP er ferdig konfigurert og fungerer
+        <br><br>
+        Svitsj/nettverk er konfigurert og operativt (riktige VLAN/porter)
+        </p> <!-- Hovedinnhold: instruksjoner og krav -->
+    </div>
+
+    <br><br> <!-- Litt plass nederst -->
+    
+</body>
+</html>
